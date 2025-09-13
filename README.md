@@ -1,4 +1,4 @@
-# Focus Blocker (Chrome Extension)
+# Deep Work - Focus Blocker (Browser Extension)
 
 A Chrome extension that blocks distracting websites for a chosen time. Built with React (Vite) and Manifest V3 using Declarative Net Request.
 
